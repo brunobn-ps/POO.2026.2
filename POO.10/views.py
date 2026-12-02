@@ -48,6 +48,9 @@ class View:
         clientes = [c for c in View.cliente_listar() if c.id != id]
         Persistencia.salvar(ARQ_CLIENTES, clientes)
 
+
+# ============================================================
+
     @staticmethod
     def categoria_listar():
         return Persistencia.carregar(ARQ_CATEGORIAS, Categoria)
@@ -72,6 +75,9 @@ class View:
     def categoria_excluir(id: int):
         cats = [c for c in View.categoria_listar() if c.id != id]
         Persistencia.salvar(ARQ_CATEGORIAS, cats)
+
+
+# ============================================================
 
     @staticmethod
     def produto_listar():
@@ -105,6 +111,9 @@ class View:
         for p in prods:
             p.preco = round(p.preco * fator, 2)
         Persistencia.salvar(ARQ_PRODUTOS, prods)
+
+
+# ============================================================
 
     @staticmethod
     def venda_listar_todas():

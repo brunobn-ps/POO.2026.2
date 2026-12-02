@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "nome": "Administrador",
+        "email": "admin",
+        "fone": "0000-0000",
+        "senha": "admin"
+    },
+    {
+        "id": 2,
+        "nome": "ITALO BRUNO DE LIMA MELO",
+        "email": "italo.bruno1@escolar.ifrn.edu.br",
+        "fone": "84998412725",
+        "senha": "Bruninho10*#"
+    }
+]
