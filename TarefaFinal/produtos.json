@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "descricao": "Fone Bluetooth",
+        "preco": 150.0,
+        "estoque": 8,
+        "id_categoria": 1,
+        "imagem": "imagens/image.png"
+    }
+]

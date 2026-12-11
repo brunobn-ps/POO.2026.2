@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "nome": "DM Entregas",
+        "email": "dmentregas@email.com",
+        "fone": "8499999999",
+        "veiculo": "Moto",
+        "senha": "123"
+    },
+    {
+        "id": 2,
+        "nome": "Douglas Muniz",
+        "email": "dmentregas@gmail.com",
+        "fone": "84999999999",
+        "veiculo": "Moto",
+        "senha": "123"
+    }
+]

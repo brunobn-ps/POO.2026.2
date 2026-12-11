@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "data": "2026-12-11T01:29:20.824452",
+        "carrinho": false,
+        "total": 300.0,
+        "id_cliente": 2,
+        "id_entregador": 2,
+        "status": "Pedido entregue"
+    }
+]
